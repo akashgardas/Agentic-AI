@@ -1,0 +1,149 @@
+# ----------------------------
+# OS files
+# ----------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# Editor / IDE
+# ----------------------------
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+
+# ----------------------------
+# Environment / secrets
+# ----------------------------
+.env
+.env.*
+!.env.example
+.envrc
+
+# ----------------------------
+# Python
+# ----------------------------
+__pycache__/
+*.py[codz]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+dist/
+build/
+site/
+.eggs/
+*.egg
+*.egg-info/
+pip-log.txt
+
+# ----------------------------
+# Node.js
+# ----------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.yarn/
+.pnp.*
+.parcel-cache/
+.next/
+.nuxt/
+.svelte-kit/
+dist/
+coverage/
+*.tsbuildinfo
+.eslintcache
+.stylelintcache
+.vite/
+
+# ----------------------------
+# Java / Maven
+# ----------------------------
+target/
+*.class
+*.jar
+*.war
+*.ear
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# ----------------------------
+# Logs / runtime
+# ----------------------------
+logs/
+*.log
+*.out
+*.err
+*.pid
+*.pid.lock
+
+# ----------------------------
+# Local databases / caches
+# ----------------------------
+*.db
+*.sqlite3
+.cache/
+tmp/
+temp/
+
+# ----------------------------
+# Ollama / AI app outputs
+# ----------------------------
+models/
+model-cache/
+ollama-data/
+chroma/
+faiss_index/
+vectorstore/
+embeddings/
+sessions/
+memory/
+artifacts/
+outputs/
+
+# ----------------------------
+# Uploaded / generated office files
+# ----------------------------
+uploads/
+generated/
+reports/
+exports/
+
+# ----------------------------
+# Test / coverage artifacts
+# ----------------------------
+.coverage
+coverage/
+pytestdebug.log
+
+# ----------------------------
+# Optional: keep project folders, ignore contents
+# ----------------------------
+# uploads/*
+# !uploads/.gitkeep
+# outputs/*
+# !outputs/.gitkeep
